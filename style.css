@@ -1,0 +1,111 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'inter',sans-serif;
+    background-color:hsl(0, 0%, 8%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    min-height: 100vh;
+    gap: 1rem;
+}
+
+.card{
+    background-color:hsl(0, 0%, 12%);
+    width: 100%;
+    border-radius: 1rem;
+    display: flex;
+    align-items: center;
+   flex-direction: column;
+   padding: 3rem;
+   
+}
+
+.avatar{
+    height: 6rem;
+    width: 6rem;
+    border-radius: 50%;
+}
+
+.name{
+    color:hsl(0, 0%, 100%);
+    font-size: 1.7rem;
+    font-weight: 700;
+    line-height: 1.5;
+    margin: 2rem 0rem 0rem ;
+}
+
+.location{
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: hsla(75, 94%, 57%, 0.664);
+    margin: 0rem 0rem 2rem;
+}
+
+.description{
+    color: hsl(0, 0%, 49%);
+    font-size: 1rem;
+    font-weight: 400;
+    margin: 0 2rem;
+}
+
+.links {
+    width: 100%; 
+    margin-top: 1.5rem;
+}
+
+.links a{
+    background-color: hsl(0, 0%, 20%);
+    color:hsl(0, 0%, 100%);
+    border-radius: 0.5rem;
+    padding: 1rem ;
+    margin-bottom: 1.5rem;
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+ul{
+    list-style: none;
+}
+
+
+.links a:hover{
+    background-color:hsla(75, 94%, 57%, 0.664);
+    color: black;
+    
+}
+
+.links a:active{
+    background-color:hsl(75, 94%, 57%);
+    transform: scale(0.97);
+}
+
+
+.attribution{
+    font-size: 1rem;
+    font-weight: 700;
+    color:hsl(0, 0%, 100%);
+    margin-top: 1rem;
+}
+
+
+.attribution a{
+    color: hsla(75, 94%, 57%, 0.664);
+    text-decoration: none;
+}
+
+ .attribution a:visited{
+        color: hsla(75, 94%, 57%, 0.664);
+    }
+
+.attribution a:hover{
+    color:hsl(75, 94%, 57%);
+    text-decoration: underline;
+}
